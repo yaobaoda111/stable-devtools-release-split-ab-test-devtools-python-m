@@ -1,0 +1,19 @@
+# stable-devtools-release-split-ab-test-devtools-python-m
+
+> Stable developer-tools release assignment with resolved user context and diagnostics.
+
+## What this repository proves
+
+User outcome: A deterministic release assignment function that keeps each developer in one variant and returns build-facing diagnostics.
+Use case: devtools release bucketing
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `BASE_URL = "https://api.infrai.cc"`
+
+Infrai capabilities used: flags.get_value, auth.user.get
+Runnable entry points: see README.md
+Verification sources: `tests/test_release_experiment.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
